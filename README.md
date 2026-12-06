@@ -1,4 +1,4 @@
-# EducaPro – Backend con microservicios (DSY1104 Desarrollo Fullstack II)
+# EducaPro – Backend con microservicios (DSY1104 Desarrollo Fullstack II).
 
 Backend de la tienda online de cursos **EducaPro**. Está hecho con Spring Boot 4, Java 21, MySQL, Spring Security, JWT y Spring Cloud Gateway.
 
@@ -240,5 +240,6 @@ Las respuestas JSON se envían comprimidas con gzip, lo que ayuda con conexiones
 
 - **Usuario**: el RUN es requerido, tiene 7 a 9 caracteres sin puntos ni guion y se valida el dígito verificador. Nombre de máximo 50 caracteres, apellidos de máximo 100, correo de máximo 100 con dominio permitido. Dirección requerida, de máximo 300. Fecha de nacimiento opcional.
 - **Producto**: código de mínimo 3 caracteres, nombre de máximo 100, descripción de máximo 500. Precio ≥ 0, stock ≥ 0 y stock crítico opcional ≥ 0. La categoría es requerida. El precio de oferta debe ser menor que el precio normal.
-#   e d u c a p r o - E . T  
+#   e d u c a p r o - E . T 
+ 
  
